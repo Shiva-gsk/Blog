@@ -1,0 +1,34 @@
+/* Register design tokens for Tailwind v4 */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --font-app: var(--font-google-sans-code);
+}
+
+/* Obsidian Paper - Light */
+:root,
+[data-theme="light"] {
+  --background: #F7F7F4;
+  --foreground: #202833;
+  --accent: #2563EB;
+  --accent-foreground: #FFFFFF;
+  --muted: #E9EDF2;
+  --muted-foreground: #526071;
+  --border: #DCE1E5;
+}
+
+/* Obsidian Paper - Dark */
+[data-theme="dark"] {
+  --background: #111827;
+  --foreground: #E8EDF5;
+  --accent: #7CB5FF;
+  --accent-foreground: #102033;
+  --muted: #1F2937;
+  --muted-foreground: #A7B2C2;
+  --border: #344155;
+}
